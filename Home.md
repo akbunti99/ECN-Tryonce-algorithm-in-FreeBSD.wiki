@@ -1,6 +1,6 @@
 ## BSD-06: ​Implementation of ECN+/TryOnce algorithm in FreeBSD
 ## Weekly Progress 
-### [Week 1 (September 15-21, 2018)](https://github.com/akbunti99/ECN-Tryonce-algorithm-in-FreeBSD/wiki)
+### [Week 1 (September 15-21, 2018)](https://github.com/akbunti99/ECN-Tryonce-algorithm-in-FreeBSD/wiki/week1)
 * Assignment allotted.
 * skimmed through the FreeBSD handbook (introduction and installation part only).
 ### Week 2 (September 22-28, 2018)
