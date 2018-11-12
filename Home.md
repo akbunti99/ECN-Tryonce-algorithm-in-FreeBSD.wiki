@@ -3,7 +3,7 @@
 ### [Week 1 (September 15-21, 2018)](https://github.com/akbunti99/ECN-Tryonce-algorithm-in-FreeBSD/wiki/WEEK1)
 * Assignment allotted.
 * skimmed through the FreeBSD handbook (introduction and installation part only).
-### [Week 2 (September 22-28, 2018)](https://github.com/akbunti99/ECN-Tryonce-algorithm-in-FreeBSD/wiki/WEEK2)
+### Week 2 (September 22-28, 2018)
 * Mid Semester Exams.
 ### [Week 3 (September 29-October 5, 2018)](https://github.com/akbunti99/ECN-Tryonce-algorithm-in-FreeBSD/wiki/WEEK3)
 * Gathered knowledge about ECN.
