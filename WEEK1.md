@@ -1,8 +1,37 @@
-**ECN :Explicit congestion control**
+# WEEK 1
 
-It is an algorithm to notify the server/sender that the network has experienced congestion in the network. When the AQM algorithms predict that queue length is more then min_thresh. The router sets Congestion Experienced bit. When the receiver receives this packet, it understands that congestion was experienced it sets ECN Echo bit in the ACK packet.If the Echo bit is set the sender understands that it has to reduce its Congestion Window Size. Thus this reduces packet drops when congestion is predicted. If the AQM queue length passes max_thresh the packets are dropped. 
-TCP SYN and TCP SYN+ACK are used for establishing ECN and hence don't have ECN capability. Clearly TCP SYN and TCP SYN+ACK Packets get dropped during congestion. For small transfers this adds to a lot of waiting. 
+What is FreeBSD?
+FreeBSD installation in VirtualBox
+Difference between Packet loss and ECN ( technique of congestion control )
+What is freeBSD?
+About:
 
-**ECN+: Explicit Congestion Notification**
+FreeBSD is a free and open-source Unix-like operating system descended from Research Unix via the 'Berkeley Software Distribution' (BSD).The first version of FreeBSD was released in 1993.
 
-So ECN+ algorithm suggests that we should use ECN in TCP control messages too. But we should note that if we use ECN for TCP SYN , TCP SYN Attacks becomes dangerous and gives a lot of scope for malicious attackers. If TCP syn is given ECN the packets get prolonged before getting dropped and spreading the attack. So we can use ECN for SYN+ACK as if a server is initiating a SYN+ACK attack the host will drop the packet as it didn't send a SYN.
+FreeBSD vs Linux:
+
+FreeBSD has similarities with Linux, with two major differences in scope and licensing: FreeBSD maintains a complete system, i.e. the project delivers a kernel, device drivers, userland utilities, and documentation, as opposed to Linux only delivering a kernel and drivers, and relying on third-parties for system software.and FreeBSD source code is generally released under a permissive BSD license, as opposed to the copyleft GPL used by Linux.
+
+Uses:
+
+As a general purpose operating system FreeBDS is used as Server, Desktop, Embedded systems
+
+Networking:
+
+FreeBSD's TCP/IP stack is based on the 4.2BSD implementation of TCP/IP which greatly contributed to the widespread adoption of these protocols.FreeBSD also supports IPv6, SCTP, IPSec, and wireless networking.
+
+Kernel:
+
+FreeBSD's kernel provides support for some essential tasks such as managing processes, communication, booting and filesystems. FreeBSD has a monolithic kernel,[75] with modular design. Different parts of the kernel, such as drivers, are designed as modules. The user can load and unload these modules at any time.
+
+FreeBSD and Other OS
+
+FreeBSD source code is generally released under a permissive BSD license, Due to its licensing, much of FreeBSD's codebase has become an integral part of other operating systems, such as Apple's Darwin (the basis for macOS, iOS, watchOS, and tvOS), FreeNAS (an open-source NAS/SAN operating system), the Nintendo Switch system software,and the system software for Sony's PlayStation 3 and PlayStation 4.
+
+FreeBSD installation in VirtualBox
+Installation using IOS image:
+
+Download IOS image from here [amd64]
+For more detail check [here]
+Difference between Packet loss and ECN
+Active queue management mechanisms may use one of several methods for indicating congestion to end-nodes. One is to use packet drops, as is currently done. However, active queue management allows the router to use the Congestion Experienced (CE) codepoint in a packet header as an indication of congestion, instead of relying solely on packet drops. This has the potential of reducing the impact of loss on latency-sensitive flows.
