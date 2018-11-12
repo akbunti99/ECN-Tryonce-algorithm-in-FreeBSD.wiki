@@ -1,8 +1,8 @@
 # WeeK 1
 
-*### What is FreeBSD? 
-*### FreeBSD installation in VirtualBox
-*### Difference between Packet loss and ECN ( technique of congestion control )
+* ### What is FreeBSD? 
+* ### FreeBSD installation in VirtualBox
+* ### Difference between Packet loss and ECN ( technique of congestion control )
 
 ### What is freeBSD?
 
