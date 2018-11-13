@@ -14,5 +14,23 @@
 * Completely set up a Github Repository for this Project.
 * completed reading RFC 3168.
 * started reading RFC 5562.
-### [WEEK 5 (October 12-19, 2018)](https://github.com/akbunti99/ECN-Tryonce-algorithm-in-FreeBSD/wiki/WEEK5)
-*Went through codes
+### Week 5 (October 13-19, 2018)
+* Learned how to install FreeBSD on virtual box Workstation from the handbook.
+* Installed FreeBSD 11.2 version on virtual box.
+* Read about building custom kernels in FreeBSD.
+### Week 6 (October 20-26, 2018)
+* Found the files where changes to be made in FreeBSD.
+* Read about **tcp_syncache.c, tcp_input.c and tcp_output.c** from FreeBSD man pages.
+### Week 7 (October 27- November 2, 2018)
+* Discussed with other groups about configuring FreeBSD kernel.
+
+### Week 8 (November 3-9, 2018)
+* Discussed with other groups about the relevant files.
+
+*  Found the lines where the changes are to be made
+
+
+### Week 9 (November 10-15, 2018)
+* made changes in tcp_syncache.c at line 1681.
+* made changes in tcp_output.c at line 1095.
+
