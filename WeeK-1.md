@@ -1,8 +1,8 @@
-# WeeK 1
+#FreeBSD
 
 * ### What is FreeBSD? 
 * ### FreeBSD installation in VirtualBox
-* ### Difference between Packet loss and ECN ( technique of congestion control )
+* ### Difference between Packet loss and ECN (technique of congestion control)
 
 ### What is freeBSD?
 
@@ -30,10 +30,9 @@ FreeBSD's kernel provides support for some essential tasks such as managing proc
 
 FreeBSD source code is generally released under a permissive BSD license, Due to its licensing, much of FreeBSD's codebase has become an integral part of other operating systems, such as Apple's Darwin (the basis for macOS, iOS, watchOS, and tvOS), FreeNAS (an open-source NAS/SAN operating system), the Nintendo Switch system software,and the system software for Sony's PlayStation 3 and PlayStation 4.
 
-FreeBSD installation in VirtualBox
-Installation using IOS image:
-
-Download IOS image from here [amd64]
-For more detail check [here]
-Difference between Packet loss and ECN
+###FreeBSD installation in VirtualBox
+*Installation using IOS image:
+*Download IOS image from here [amd64]
+*For more detail check [here]
+###Difference between Packet loss and ECN
 Active queue management mechanisms may use one of several methods for indicating congestion to end-nodes. One is to use packet drops, as is currently done. However, active queue management allows the router to use the Congestion Experienced (CE) codepoint in a packet header as an indication of congestion, instead of relying solely on packet drops. This has the potential of reducing the impact of loss on latency-sensitive flows.
