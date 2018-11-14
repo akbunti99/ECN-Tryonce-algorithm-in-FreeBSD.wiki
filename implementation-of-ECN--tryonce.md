@@ -11,7 +11,7 @@ Above change was made in the **../sys/netinet/tcp_syncache.c** file
                      }               
 ## 2.implementation of ecn+/tryonce
 
-* A chunk of code was added to **../sys/netinet/tcp_output.c** at line 1697.
+* A chunk of code was added to **../sys/netinet/tcp_output.c** at line 1097.
 
                /* If client has already sent a SYN and the server has to send SYN-ACK in reply while it is in LISTEN state 
                                                                                               */
