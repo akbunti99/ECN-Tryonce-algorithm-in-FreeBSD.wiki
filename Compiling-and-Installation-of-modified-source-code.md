@@ -1,4 +1,4 @@
-# Compilation and installation of modified source code
+
 ## Step 1:
 Go to the source directory.
 
@@ -8,6 +8,8 @@ Compile the world, everything except the kernel. (This step takes almost 4 hours
 
     make buildworld
 ## Step 3: Building a custom kernel
+
+
 The standard FreeBSD kernel is based on a kernel config file called GENERIC. The GENERIC kernel includes the most commonly-needed device drivers and options.Kernel config files are located in /usr/src/sys/arch/conf/, where arch is the output from uname -m.On most computers, that is amd64, giving a config file directory of /usr/src/sys/amd64/conf/.
 
 A custom config file can be created by copying the GENERIC config file. In this example, the new custom kernel is named MYKERNEL
