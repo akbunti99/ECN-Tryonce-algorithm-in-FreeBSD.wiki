@@ -2,7 +2,7 @@
 ## Step 1:
 Go to the source directory.
 
-   cd /usr/src
+    cd /usr/src
 ## Step 2:
 Compile the world, everything except the kernel. (This step takes almost 4 hours varying hardware to hardware.)
 
@@ -14,9 +14,9 @@ The standard FreeBSD kernel is based on a kernel config file called GENERIC. The
 
 A custom config file can be created by copying the GENERIC config file. In this example, the new custom kernel is named MYKERNEL
 
-   cp /usr/src/sys/amd64/conf/GENERIC /root/MYKERNEL
-   cd /usr/src/sys/amd64/conf
-   ln -s /root/MYKERNEL
+    cp /usr/src/sys/amd64/conf/GENERIC /root/MYKERNEL
+    cd /usr/src/sys/amd64/conf
+    ln -s /root/MYKERNEL
 The custom kernel is built by setting KERNCONF to the kernel config file on the command line:(This step takes almost 30 minutes)
 
    make buildkernel KERNCONF=MYKERNEL
