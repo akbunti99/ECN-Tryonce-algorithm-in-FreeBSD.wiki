@@ -11,7 +11,7 @@ Above change was made in the ../sys/netinet/tcp_syncache.c file
                      }               
 ## 2.implementation of ecn+/tryonce
 
-* A chunk of code was added to # tcp_output.c at line 1697.
+* A chunk of code was added to **tcp_output.c** at line 1697.
 
                /* If client has already sent a SYN and the server has to send SYN-ACK in reply while it is in LISTEN state 
                                                                                               */
@@ -21,7 +21,7 @@ Above change was made in the ../sys/netinet/tcp_syncache.c file
  		TCPSTAT_INC(tcps_ecn_ect0);			/* Update the TCPSTAT */
 	            }
 
-* A chunk of code was added to handle echo flag and ack in # tcp_input at line 1075.
+* A chunk of code was added to handle echo flag and ack in  **tcp_input** at line 1075.
                   
                       if(TH_ACK && TH_SYN && IPTOS_ECN_CE)
 			TH_ECNECHO = 1;  /* for syn|ack */
